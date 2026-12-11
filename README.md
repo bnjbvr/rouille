@@ -137,6 +137,7 @@ Please don't introduce swear words, though: we will not excuse your French.
 - Nepali: [khiya (खिया)](https://github.com/sudanchapagain/khiya.git)
 - Sanskrit: [jangam](https://github.com/ishantanu/jangam.git)
 - Scottish Gaelic: [meirg](https://github.com/KSPAtlas/meirg)
+- Ch'ti: [chrouille](https://github.com/XNinety9/chrouille)
 - All of the above: [unirust](https://github.com/charyan/unirust)
 
 ## un grand merci
