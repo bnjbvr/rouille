@@ -138,6 +138,7 @@ Please don't introduce swear words, though: we will not excuse your French.
 - Sanskrit: [jangam](https://github.com/ishantanu/jangam.git)
 - Scottish Gaelic: [meirg](https://github.com/KSPAtlas/meirg)
 - Ch'ti: [chrouille](https://github.com/XNinety9/chrouille)
+- Leet: [ru57](https://gitlab.com/cpu-stack/ru57)
 - All of the above: [unirust](https://github.com/charyan/unirust)
 
 ## un grand merci
